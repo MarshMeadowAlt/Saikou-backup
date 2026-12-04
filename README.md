@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Saikou](https://github.com/MarshMeadow/Saikou)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # **Saikou**
 
 <p align="center">
